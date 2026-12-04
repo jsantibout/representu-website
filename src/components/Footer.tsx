@@ -170,7 +170,12 @@ const Footer = () => {
 
         <div className="border-t border-white/20 mt-8 pt-8 text-center">
           <p className="text-white/60 text-sm">
-            © 2025 Represent U. All rights reserved. Empowering organizations to change the world.
+            © {new Date().getFullYear()} Represent U. All rights reserved. Empowering organizations to change the world.
+          </p>
+          <p className="text-sm mt-2">
+            <Link href="/privacy" className="text-white/80 underline hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-black rounded">
+              Privacy Policy
+            </Link>
           </p>
         </div>
       </div>

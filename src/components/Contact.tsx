@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { Mail, MapPin, Facebook, Instagram, Linkedin} from "lucide-react";
 
 const Contact = () => {
@@ -82,6 +83,10 @@ const Contact = () => {
           <div className="space-y-6">
             <h2 className="text-2xl font-bold mb-4 text-foreground">Schedule a Consultation</h2>
             <h3 className="text-muted-foreground leading-relaxed mb-8">Tell us about your organization and how we can help amplify your impact.</h3>
+            <p className="text-sm text-muted-foreground">
+              By submitting this form, you agree that we may email you about your inquiry and our services. You can unsubscribe at any time. See our{" "}
+              <Link href="/privacy" className="text-primary underline">Privacy Policy</Link>.
+            </p>
             <iframe
               src="https://api.leadconnectorhq.com/widget/form/Ue0cI3Bkg4Q8vEU4YBtS"
               style={{width: '100%', height: '600px', border: 'none', borderRadius: '3px'}}

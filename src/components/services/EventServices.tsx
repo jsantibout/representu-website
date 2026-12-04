@@ -71,7 +71,7 @@ const EventServices = () => {
                 <span className="text-foreground">Testimonials</span>
               </h2>
               <div className="mt-6 pb-10 flex justify-center">
-                <VideoPlayer videoSrc={"https://www.youtube.com/embed/Y75M3K6hdno?autoplay=1"} />
+                <VideoPlayer videoSrc={"https://www.youtube.com/embed/Y75M3K6hdno"} />
               </div>
               <div>
                 <VideoPlayer videoSrc={"https://www.youtube.com/embed/FMMxxdx-uZk"} />
